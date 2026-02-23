@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" fill="none">
+  <rect width="200" height="100" fill="white"/>
+  <!-- Eagle head simplified circle -->
+  <circle cx="100" cy="28" r="18" fill="none" stroke="#00AEEF" stroke-width="3"/>
+  <path d="M88 22 Q100 14 112 22 Q106 30 100 28 Q94 30 88 22Z" fill="#00AEEF"/>
+  <circle cx="94" cy="24" r="3" fill="white"/>
+  <!-- barclaycard text -->
+  <text x="100" y="66" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#00AEEF" text-anchor="middle">barclaycard</text>
+  <!-- payments text -->
+  <text x="100" y="86" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#00AEEF" text-anchor="middle">payments</text>
+</svg>

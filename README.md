@@ -2,11 +2,11 @@
 
 Modern, responsive website for CoEngineer built with Next.js, TypeScript, and Tailwind CSS. The website showcases our consultancy services, team expertise, and professional offerings.
 
-## 🚀 Live Website
+## Live Website
 
 Visit us at [www.coengineer.co.uk](https://www.coengineer.co.uk)
 
-## ✨ Features
+## Features
 
 - **Modern Design System**: Utilizing Tailwind CSS for consistent styling
 - **Responsive Layout**: Optimized for all device sizes
@@ -14,7 +14,7 @@ Visit us at [www.coengineer.co.uk](https://www.coengineer.co.uk)
 - **Performance Optimized**: Built with Next.js for optimal loading speeds
 - **Type-Safe**: Written in TypeScript for better development experience
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework**: Next.js 14
 - **Language**: TypeScript
@@ -22,7 +22,7 @@ Visit us at [www.coengineer.co.uk](https://www.coengineer.co.uk)
 - **Deployment**: Vercel
 - **Version Control**: Git
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 coengineer-website/
@@ -36,7 +36,7 @@ coengineer-website/
 └── styles/           # Global styles and Tailwind config
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Clone the repository**
    ```bash
@@ -64,7 +64,7 @@ coengineer-website/
    npm start
    ```
 
-## 🌐 Deployment
+## Deployment
 
 The website is deployed on Vercel with automatic deployments configured for the main branch.
 
@@ -74,7 +74,7 @@ The website is deployed on Vercel with automatic deployments configured for the 
 - SSL: Enabled (Auto-renewed by Vercel)
 - DNS Provider: Hostinger
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
@@ -82,10 +82,10 @@ The website is deployed on Vercel with automatic deployments configured for the 
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
+## License
 
 This project is proprietary and confidential. All rights reserved.
 
-## 📞 Support
+## Support
 
 For any questions or support, please contact us through our [website](https://www.coengineer.co.uk/contact).

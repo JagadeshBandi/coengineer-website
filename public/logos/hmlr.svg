@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" fill="none">
+  <rect width="320" height="120" fill="white"/>
+  <!-- Text -->
+  <text x="10" y="52" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a" letter-spacing="-0.5">HM Land</text>
+  <text x="10" y="90" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a" letter-spacing="-0.5">Registry</text>
+  <!-- Hexagon cluster (simplified) -->
+  <g transform="translate(210,20)">
+    <!-- Row 1 -->
+    <polygon points="30,0 45,8 45,24 30,32 15,24 15,8" fill="#8DC63F"/>
+    <polygon points="52,0 67,8 67,24 52,32 37,24 37,8" fill="#CCCCCC"/>
+    <!-- Row 2 -->
+    <polygon points="19,28 34,36 34,52 19,60 4,52 4,36" fill="#CCCCCC"/>
+    <polygon points="41,28 56,36 56,52 41,60 26,52 26,36" fill="#F5E642"/>
+    <polygon points="63,28 78,36 78,52 63,60 48,52 48,36" fill="#8DC63F"/>
+    <!-- Row 3 -->
+    <polygon points="30,56 45,64 45,80 30,88 15,80 15,64" fill="#F5E642"/>
+    <polygon points="52,56 67,64 67,80 52,88 37,80 37,64" fill="#CCCCCC"/>
+    <!-- Center white -->
+    <polygon points="41,28 56,36 56,52 41,60 26,52 26,36" fill="white" opacity="0.4"/>
+  </g>
+</svg>

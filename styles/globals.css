@@ -6,38 +6,225 @@
   html {
     scroll-behavior: smooth;
   }
-  
+
   body {
     @apply text-gray-900 bg-white;
   }
+
+  * {
+    box-sizing: border-box;
+  }
 }
 
+
+/* ── Marquee ── */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-reverse {
+  0%   { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+/* ── Water ripple keyframes ── */
+@keyframes water-ripple {
+  0%   { width: 0px; height: 0px; opacity: 0.9; border-width: 2px; }
+  40%  { opacity: 0.6; border-width: 1.5px; }
+  100% { width: 80px; height: 80px; opacity: 0; border-width: 0.5px; }
+}
+
+@keyframes water-drop {
+  0%   { opacity: 0.7; transform: translate(-50%, -50%) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(0.1); }
+}
+
+/* ── Keyframes ── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-18px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+  50%       { box-shadow: 0 0 32px 8px rgba(34,197,94,0.25); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes gradient-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes particle-drift {
+  0%   { transform: translateY(0) translateX(0) scale(1); opacity: 0.7; }
+  100% { transform: translateY(-120px) translateX(40px) scale(0); opacity: 0; }
+}
+
+@keyframes border-glow {
+  0%, 100% { border-color: rgba(34,197,94,0.3); }
+  50%       { border-color: rgba(34,197,94,0.9); }
+}
+
+@keyframes count-up {
+  from { opacity: 0; transform: scale(0.5); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* ── Utility classes ── */
 @layer components {
   .btn-primary {
-    @apply bg-primary-600 text-white px-6 py-3 rounded-lg font-medium 
-           hover:bg-primary-700 transition-all duration-300
+    @apply relative overflow-hidden bg-primary-600 text-white px-8 py-3 rounded-full font-semibold
+           transition-all duration-300
            focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+    box-shadow: 0 4px 24px rgba(34,197,94,0.3);
   }
-  
+  .btn-primary::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,0.25) 50%, transparent 70%);
+    background-size: 200% 100%;
+    animation: shimmer 2.4s infinite;
+  }
+  .btn-primary:hover {
+    @apply bg-primary-700;
+    box-shadow: 0 8px 32px rgba(34,197,94,0.5);
+    transform: translateY(-2px);
+  }
+
+  .btn-outline {
+    @apply relative overflow-hidden border-2 border-white/60 text-white px-8 py-3 rounded-full font-semibold
+           transition-all duration-300 backdrop-blur-sm;
+  }
+  .btn-outline:hover {
+    @apply border-white bg-white/10;
+    transform: translateY(-2px);
+  }
+
   .section-padding {
     @apply py-24 md:py-32;
   }
-  
+
   .container-padding {
     @apply px-4 sm:px-6 lg:px-8;
   }
 
   .gradient-text {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-600 to-accent-500 animate-gradient;
+    background: linear-gradient(135deg, #22c55e, #38bdf8, #a78bfa);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 3s linear infinite;
   }
 
   .card {
-    @apply bg-white rounded-xl shadow-soft hover:shadow-lg transition-shadow duration-300 p-6;
+    @apply bg-white rounded-2xl p-6;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 48px rgba(0,0,0,0.12);
+  }
+
+  .glass-card {
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 1.25rem;
+    transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+  }
+  .glass-card:hover {
+    background: rgba(255,255,255,0.12);
+    border-color: rgba(34,197,94,0.4);
+    transform: translateY(-6px);
   }
 
   .input-field {
-    @apply w-full px-4 py-2 rounded-lg border border-gray-300 
+    @apply w-full px-5 py-3 rounded-xl border border-gray-200 bg-white
            focus:ring-2 focus:ring-primary-500 focus:border-transparent
-           transition-all duration-300;
+           transition-all duration-300 outline-none;
+  }
+  .input-field:focus {
+    box-shadow: 0 0 0 4px rgba(34,197,94,0.12);
+  }
+
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2.5s ease-in-out infinite;
+  }
+
+  .animate-slide-up {
+    animation: slide-up 0.7s ease forwards;
+  }
+
+  .animate-gradient-shift {
+    background-size: 200% 200%;
+    animation: gradient-shift 6s ease infinite;
+  }
+
+  .animate-spin-slow {
+    animation: spin-slow 12s linear infinite;
+  }
+
+  .animate-border-glow {
+    animation: border-glow 2s ease-in-out infinite;
+  }
+
+  .animate-marquee {
+    animation: marquee 35s linear infinite;
+  }
+  .animate-marquee:hover {
+    animation-play-state: paused;
+  }
+
+  .animate-marquee-reverse {
+    animation: marquee-reverse 35s linear infinite;
+  }
+  .animate-marquee-reverse:hover {
+    animation-play-state: paused;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 40%, #064e3b 100%);
+    background-size: 200% 200%;
+    animation: gradient-shift 8s ease infinite;
+  }
+
+  .section-gradient {
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  }
+
+  .tag {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold;
+    background: rgba(34,197,94,0.12);
+    color: #16a34a;
+    border: 1px solid rgba(34,197,94,0.25);
   }
 }

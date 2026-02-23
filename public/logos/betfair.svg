@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 100" fill="none">
+  <rect width="240" height="100" rx="6" fill="#F5A623"/>
+  <!-- Up arrow -->
+  <polygon points="28,55 38,35 48,55" fill="#1a1a1a"/>
+  <rect x="33" y="55" width="10" height="14" fill="#1a1a1a"/>
+  <!-- Down arrow -->
+  <polygon points="18,45 28,65 38,45" fill="#1a1a1a"/>
+  <rect x="23" y="31" width="10" height="14" fill="#1a1a1a"/>
+  <text x="148" y="65" font-family="Arial Black, Arial, sans-serif" font-size="44" font-weight="900" fill="#1a1a1a" text-anchor="middle">betfair</text>
+</svg>

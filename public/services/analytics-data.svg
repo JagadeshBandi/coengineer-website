@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#052e2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <g opacity="0.35">
+    <rect x="180" y="160" width="1240" height="580" rx="28" fill="#0b1220" stroke="#334155" stroke-width="4"/>
+  </g>
+
+  <g opacity="0.9">
+    <path d="M320 660V260" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+    <path d="M320 660H1280" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+
+    <rect x="420" y="430" width="110" height="230" rx="14" fill="#0b1220" stroke="#334155" stroke-width="4"/>
+    <rect x="590" y="360" width="110" height="300" rx="14" fill="#0b1220" stroke="#334155" stroke-width="4"/>
+    <rect x="760" y="290" width="110" height="370" rx="14" fill="#0b1220" stroke="#334155" stroke-width="4"/>
+    <rect x="930" y="470" width="110" height="190" rx="14" fill="#0b1220" stroke="#334155" stroke-width="4"/>
+    <rect x="1100" y="330" width="110" height="330" rx="14" fill="#0b1220" stroke="#334155" stroke-width="4"/>
+
+    <path d="M475 430V660" stroke="url(#accent)" stroke-width="10"/>
+    <path d="M645 360V660" stroke="url(#accent)" stroke-width="10"/>
+    <path d="M815 290V660" stroke="url(#accent)" stroke-width="10"/>
+    <path d="M985 470V660" stroke="url(#accent)" stroke-width="10"/>
+    <path d="M1155 330V660" stroke="url(#accent)" stroke-width="10"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 80" fill="none">
+  <rect width="220" height="80" fill="white"/>
+  <!-- Blue rounded square icon -->
+  <rect x="8" y="16" width="48" height="48" rx="10" fill="#00B5E2"/>
+  <!-- Play triangle -->
+  <polygon points="24,28 24,52 46,40" fill="white"/>
+  <!-- blinkbox text -->
+  <text x="130" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#00B5E2" text-anchor="middle">blinkbox</text>
+</svg>

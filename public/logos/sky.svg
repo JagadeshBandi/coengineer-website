@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" fill="none">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="200" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B35"/>
+      <stop offset="30%" stop-color="#FF3CAC"/>
+      <stop offset="65%" stop-color="#C850C0"/>
+      <stop offset="100%" stop-color="#4158D0"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="100" fill="white"/>
+  <text x="100" y="72" font-family="Arial Black, Arial, sans-serif" font-size="72" font-weight="900" fill="url(#skyGrad)" text-anchor="middle">sky</text>
+</svg>
